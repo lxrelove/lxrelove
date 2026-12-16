@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="././galaxy-pixel-animated.gif" width="840" alt="Animated pixel-art galaxy with a bright white and orange centre and pink, magenta, violet, blue and turquoise arms" />
+  <img src="./galaxy-liquid-glass.gif" width="840" alt="Animated-liquid-glass-galaxy" />
 </p>
 
 ## 🛠️ What I build
