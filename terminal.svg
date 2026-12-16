@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-label="Terminal prompt: lxrelove, building websites, AI automations and APIs">
+  <title>lxrelove terminal</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="55%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="55%" stop-color="#a855f7"/><stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1420"/><stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .line1 { animation: reveal 9s steps(1, end) infinite; }
+    .line2 { animation: reveal2 9s steps(1, end) infinite; }
+    .line3 { animation: reveal3 9s steps(1, end) infinite; }
+    .line4 { animation: reveal4 9s steps(1, end) infinite; }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    .scan { animation: scan 7s ease-in-out infinite; }
+    @keyframes reveal { 0% { opacity: 0; } 4%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes reveal2 { 0%, 16% { opacity: 0; } 20%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes reveal3 { 0%, 38% { opacity: 0; } 42%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes reveal4 { 0%, 60% { opacity: 0; } 64%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes scan { 0%, 100% { transform: translateX(-180px); opacity: 0; } 18% { opacity: .5; } 52% { transform: translateX(760px); opacity: 0; } }
+  </style>
+  <rect x="3" y="3" width="754" height="224" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2.4"/>
+  <rect x="3" y="3" width="754" height="38" rx="14" fill="rgba(255,255,255,.045)"/>
+  <line x1="3" y1="41" x2="757" y2="41" stroke="rgba(255,255,255,.10)"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" fill="#8b98b8">lxrelove@github: ~</text>
+  <rect class="scan" x="0" y="42" width="120" height="184" fill="rgba(34,211,238,.055)"/>
+  <g font-size="21">
+    <g class="line1"><text x="30" y="82" fill="#22d3ee">$</text><text x="58" y="82" fill="#e6edf3">whoami</text></g>
+    <g class="line2"><text x="30" y="132" font-size="46" font-weight="700" fill="url(#name)">lxrelove</text></g>
+    <g class="line3"><text x="30" y="172" fill="#22d3ee">$</text><text x="58" y="172" fill="#e6edf3">./build --websites --ai --apis</text></g>
+    <g class="line4"><text x="30" y="206" fill="#f472b6">&gt;</text><text x="58" y="206" fill="#9fb3c8">python · c++ · javascript</text><rect class="cursor" x="382" y="188" width="12" height="22" fill="#22d3ee"/></g>
+  </g>
+</svg>
