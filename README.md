@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./galaxy-art.svg" width="840" alt="Animated pixel-art oval galaxy with a bright white and orange centre and pink, magenta, violet, blue and turquoise arms" />
+  <img src="./galaxy-lego-animated.gif" width="840" alt="Animated brick-mosaic galaxy with a bright white and orange centre and pink, magenta, violet, blue and turquoise arms" />
 </p>
 
 ## 🛠️ What I build
