@@ -6,6 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=680&lines=Building+websites;AI+automations;APIs;Remote+tech+support;Python+%C2%B7+C%2B%2B+%C2%B7+JavaScript" alt="Building websites · AI automations · APIs · Remote tech support · Python, C++, JavaScript" />
 </p>
 
+<p align="center">
+  <img src="./galaxy-art.svg" width="840" alt="Animated pixel-art oval galaxy with a bright white and orange centre and pink, magenta, violet, blue and turquoise arms" />
+</p>
+
 ## 🛠️ What I build
 
 <table>
@@ -34,10 +38,6 @@
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <img src="./galaxy-pixel.svg" width="840" alt="Detailed pixel-art oval galaxy with a bright white and orange centre and pink, magenta, violet, blue and turquoise arms, transforming between fluid and pixel rendering" />
-</p>
 
 ## 🧰 Stuff I use
 
