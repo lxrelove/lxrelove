@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./blooming-flower.svg" width="240" alt="Animated flower blooming in a loop" />
+  <img src="./galaxy.svg" width="280" alt="Animated spiral galaxy that periodically transforms into pixel art" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:13294b,100:0d1117&height=70&section=header&text=&animation=fadeIn" alt="" />
