@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 260 260" role="img" aria-label="Animated spiral galaxy that periodically transforms into pixel art">
+  <title>Animated galaxy</title>
+  <defs>
+    <radialGradient id="space" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1b2340"/>
+      <stop offset="52%" stop-color="#0d1428"/>
+      <stop offset="100%" stop-color="#05070f"/>
+    </radialGradient>
+    <linearGradient id="arm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="52%" stop-color="#8957e5"/>
+      <stop offset="100%" stop-color="#f778ba"/>
+    </linearGradient>
+    <linearGradient id="arm2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#79c0ff"/>
+      <stop offset="55%" stop-color="#bc8cff"/>
+      <stop offset="100%" stop-color="#ffa7d6"/>
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="34%" stop-color="#fff3b0"/>
+      <stop offset="68%" stop-color="#f778ba"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur10" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur5" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="disc"><circle cx="130" cy="130" r="118"/></clipPath>
+  </defs>
+  <style>
+    .spin { transform-origin: 130px 130px; animation: spin 48s linear infinite; }
+    .spin-pixel { transform-origin: 130px 130px; animation: spin 48s steps(72) infinite; }
+    .spin-rev { transform-origin: 130px 130px; animation: spin-rev 90s linear infinite; }
+    .smooth { animation: smooth-cycle 12s ease-in-out infinite; }
+    .pixel { opacity: 0; transform-origin: 130px 130px; animation: pixel-cycle 12s linear infinite; }
+    .blocks { opacity: 0; animation: blocks 12s linear infinite; }
+    .core { transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }
+    .nebula { animation: nebula 8s ease-in-out infinite; }
+    .nebula2 { animation: nebula 10s ease-in-out -4s infinite; }
+    .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.2s ease-in-out infinite; }
+    .t2 { animation-delay: .8s; } .t3 { animation-delay: 1.6s; } .t4 { animation-delay: 2.3s; }
+    .shoot { opacity: 0; animation: shoot 12s ease-in-out infinite; }
+    .ring { animation: ring 26s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes spin-rev { to { transform: rotate(-360deg); } }
+    @keyframes smooth-cycle {
+      0%, 54% { opacity: 1; }
+      60%, 86% { opacity: 0; }
+      92%, 100% { opacity: 1; }
+    }
+    @keyframes pixel-cycle {
+      0%, 54% { opacity: 0; transform: scale(.965); animation-timing-function: steps(5, end); }
+      60%, 86% { opacity: 1; transform: scale(1); animation-timing-function: steps(5, end); }
+      92%, 100% { opacity: 0; transform: scale(.965); }
+    }
+    @keyframes blocks {
+      0%, 54% { opacity: 0; }
+      57%, 60% { opacity: .95; }
+      64%, 86% { opacity: 0; }
+      89%, 92% { opacity: .95; }
+      96%, 100% { opacity: 0; }
+    }
+    @keyframes pulse { 0%, 100% { transform: scale(.92); } 50% { transform: scale(1.1); } }
+    @keyframes nebula { 0%, 100% { opacity: .42; } 50% { opacity: .72; } }
+    @keyframes twinkle { 0%, 100% { transform: scale(.45) rotate(0deg); opacity: .25; } 50% { transform: scale(1.2) rotate(45deg); opacity: 1; } }
+    @keyframes shoot {
+      0%, 16% { opacity: 0; transform: translate(0, 0); }
+      20% { opacity: 1; }
+      27%, 100% { opacity: 0; transform: translate(-74px, 46px); }
+    }
+    @keyframes ring { to { stroke-dashoffset: -240; } }
+  </style>
+
+  <circle cx="130" cy="130" r="120" fill="url(#space)" stroke="#2a3560" stroke-width="1.5"/>
+  <g clip-path="url(#disc)">
+    <g class="spin-rev" fill="#c9d8ff">
+      <circle cx="52" cy="58" r="1.4" opacity=".7"/><circle cx="96" cy="34" r="1.1" opacity=".5"/>
+      <circle cx="188" cy="42" r="1.5" opacity=".7"/><circle cx="226" cy="96" r="1.2" opacity=".55"/>
+      <circle cx="214" cy="196" r="1.4" opacity=".65"/><circle cx="158" cy="232" r="1.1" opacity=".5"/>
+      <circle cx="72" cy="222" r="1.5" opacity=".7"/><circle cx="34" cy="158" r="1.2" opacity=".55"/>
+      <circle cx="44" cy="104" r="1" opacity=".45"/><circle cx="150" cy="26" r="1" opacity=".45"/>
+    </g>
+
+    <!-- Smooth galaxy -->
+    <g class="spin">
+      <g class="smooth">
+        <ellipse class="nebula" cx="176" cy="104" rx="66" ry="34" fill="#8957e5" filter="url(#blur10)" transform="rotate(28 176 104)"/>
+        <ellipse class="nebula2" cx="86" cy="162" rx="62" ry="32" fill="#1f6feb" filter="url(#blur10)" transform="rotate(28 86 162)"/>
+        <ellipse class="nebula" cx="150" cy="178" rx="48" ry="26" fill="#f778ba" filter="url(#blur10)" transform="rotate(-32 150 178)"/>
+        <ellipse class="nebula2" cx="104" cy="82" rx="44" ry="24" fill="#58a6ff" filter="url(#blur10)" transform="rotate(-24 104 82)"/>
+        <g fill="none" stroke-linecap="round">
+          <g stroke="url(#arm)" stroke-width="17" opacity=".55" filter="url(#blur5)">
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(120 130 130)"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(240 130 130)"/>
+          </g>
+          <g stroke="url(#arm2)" stroke-width="6" opacity=".85">
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(120 130 130)"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(240 130 130)"/>
+          </g>
+          <g stroke="#e6f0ff" stroke-width="2.2" opacity=".75">
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(60 130 130)"/>
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(180 130 130)"/>
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(300 130 130)"/>
+          </g>
+        </g>
+        <g fill="#ffffff">
+          <circle cx="150" cy="121" r="2.2"/><circle cx="172" cy="120" r="1.7" fill="#79c0ff"/>
+          <circle cx="194" cy="132" r="2.4" fill="#ffa7d6"/><circle cx="208" cy="154" r="1.8"/>
+          <circle cx="204" cy="180" r="2.2" fill="#bc8cff"/><circle cx="188" cy="196" r="1.6"/>
+          <circle cx="112" cy="146" r="2" fill="#79c0ff"/><circle cx="92" cy="160" r="2.4"/>
+          <circle cx="70" cy="176" r="1.7" fill="#ffa7d6"/><circle cx="58" cy="150" r="2"/>
+          <circle cx="76" cy="126" r="1.6" fill="#bc8cff"/><circle cx="96" cy="104" r="2.1"/>
+          <circle cx="118" cy="84" r="1.7" fill="#79c0ff"/><circle cx="146" cy="70" r="2.3" fill="#ffa7d6"/>
+          <circle cx="174" cy="76" r="1.6"/><circle cx="196" cy="96" r="2" fill="#bc8cff"/>
+          <circle cx="142" cy="146" r="1.8"/><circle cx="160" cy="162" r="2.2" fill="#ffa7d6"/>
+          <circle cx="150" cy="186" r="1.6" fill="#79c0ff"/><circle cx="118" cy="176" r="2"/>
+          <circle cx="98" cy="196" r="1.7" fill="#bc8cff"/><circle cx="104" cy="128" r="1.5"/>
+          <circle cx="128" cy="102" r="1.8" fill="#ffa7d6"/><circle cx="162" cy="98" r="1.5"/>
+          <circle cx="84" cy="92" r="1.9" fill="#79c0ff"/><circle cx="66" cy="196" r="1.5"/>
+          <circle cx="182" cy="212" r="1.6" fill="#79c0ff"/><circle cx="222" cy="126" r="1.5"/>
+          <circle cx="40" cy="128" r="1.6" fill="#ffa7d6"/><circle cx="130" cy="44" r="1.7"/>
+        </g>
+        <g class="core" filter="url(#glow)">
+          <circle cx="130" cy="130" r="34" fill="url(#core)"/>
+          <circle cx="130" cy="130" r="11" fill="#ffffff"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Pixel-art galaxy: same spiral, built from blocks -->
+    <g class="spin-pixel">
+      <g class="pixel" shape-rendering="crispEdges">
+        <g fill="#8957e5" opacity=".38">
+          <rect x="158" y="82" width="42" height="14"/><rect x="172" y="96" width="42" height="14"/>
+          <rect x="60" y="150" width="42" height="14"/><rect x="46" y="164" width="42" height="14"/>
+          <rect x="132" y="174" width="36" height="12" fill="#f778ba"/>
+          <rect x="88" y="66" width="36" height="12" fill="#58a6ff"/>
+        </g>
+        <g fill="none" stroke-linecap="square" stroke-dasharray="11 6">
+          <g stroke="#8957e5" stroke-width="15" opacity=".75">
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(120 130 130)"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(240 130 130)"/>
+          </g>
+          <g stroke="#79c0ff" stroke-width="7">
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(120 130 130)"/>
+            <path d="M130 130 C158 112 190 118 208 142 C222 161 216 188 194 200" transform="rotate(240 130 130)"/>
+          </g>
+          <g stroke="#ffa7d6" stroke-width="6" stroke-dasharray="8 5">
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(60 130 130)"/>
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(180 130 130)"/>
+            <path d="M130 130 C150 120 170 124 182 140 C191 152 187 168 174 175" transform="rotate(300 130 130)"/>
+          </g>
+        </g>
+        <g fill="#ffffff">
+          <rect x="147" y="118" width="6" height="6"/><rect x="170" y="117" width="5" height="5" fill="#79c0ff"/>
+          <rect x="191" y="129" width="7" height="7" fill="#ffa7d6"/><rect x="205" y="151" width="5" height="5"/>
+          <rect x="201" y="177" width="6" height="6" fill="#bc8cff"/><rect x="109" y="143" width="6" height="6" fill="#79c0ff"/>
+          <rect x="89" y="157" width="7" height="7"/><rect x="67" y="173" width="5" height="5" fill="#ffa7d6"/>
+          <rect x="55" y="147" width="6" height="6"/><rect x="93" y="101" width="6" height="6"/>
+          <rect x="115" y="81" width="5" height="5" fill="#79c0ff"/><rect x="143" y="67" width="7" height="7" fill="#ffa7d6"/>
+          <rect x="171" y="73" width="5" height="5"/><rect x="193" y="93" width="6" height="6" fill="#bc8cff"/>
+          <rect x="157" y="159" width="6" height="6" fill="#ffa7d6"/><rect x="115" y="173" width="6" height="6"/>
+          <rect x="81" y="89" width="5" height="5" fill="#79c0ff"/><rect x="219" y="123" width="5" height="5"/>
+          <rect x="37" y="125" width="5" height="5" fill="#ffa7d6"/><rect x="127" y="41" width="5" height="5"/>
+        </g>
+        <rect x="112" y="112" width="36" height="36" fill="#8957e5" opacity=".55"/>
+        <rect x="118" y="118" width="24" height="24" fill="#f778ba"/>
+        <rect x="123" y="123" width="14" height="14" fill="#fff3b0"/>
+        <rect x="127" y="127" width="6" height="6" fill="#ffffff"/>
+      </g>
+    </g>
+
+    <!-- Pixel blocks flashing during each transformation -->
+    <g class="blocks" shape-rendering="crispEdges">
+      <rect x="62" y="72" width="14" height="14" fill="#58a6ff"/><rect x="176" y="58" width="12" height="12" fill="#f778ba"/>
+      <rect x="204" y="142" width="15" height="15" fill="#8957e5"/><rect x="48" y="168" width="12" height="12" fill="#ffa7d6"/>
+      <rect x="120" y="196" width="14" height="14" fill="#79c0ff"/><rect x="96" y="44" width="10" height="10" fill="#bc8cff"/>
+      <rect x="158" y="176" width="10" height="10" fill="#ffffff"/><rect x="82" y="118" width="11" height="11" fill="#f778ba"/>
+      <rect x="188" y="104" width="10" height="10" fill="#ffffff"/><rect x="108" y="152" width="9" height="9" fill="#58a6ff"/>
+    </g>
+
+    <g class="shoot" stroke="#e6f0ff" stroke-width="2.4" stroke-linecap="round">
+      <line x1="214" y1="52" x2="182" y2="72" opacity=".9"/>
+      <circle cx="216" cy="51" r="2.6" fill="#ffffff" stroke="none"/>
+    </g>
+    <g fill="#ffffff">
+      <path class="twinkle" d="M58 44 l2.6 7 7 2.6 -7 2.6 -2.6 7 -2.6 -7 -7 -2.6 7 -2.6 Z"/>
+      <path class="twinkle t2" d="M208 66 l2.2 6 6 2.2 -6 2.2 -2.2 6 -2.2 -6 -6 -2.2 6 -2.2 Z" fill="#ffa7d6"/>
+      <path class="twinkle t3" d="M224 176 l2 5.4 5.4 2 -5.4 2 -2 5.4 -2 -5.4 -5.4 -2 5.4 -2 Z" fill="#79c0ff"/>
+      <path class="twinkle t4" d="M40 198 l2 5.4 5.4 2 -5.4 2 -2 5.4 -2 -5.4 -5.4 -2 5.4 -2 Z"/>
+    </g>
+  </g>
+  <ellipse class="ring" cx="130" cy="130" rx="112" ry="40" fill="none" stroke="#58a6ff" stroke-width="1.3" stroke-dasharray="3 9" opacity=".45" transform="rotate(-18 130 130)"/>
+  <circle cx="130" cy="130" r="120" fill="none" stroke="#58a6ff" stroke-width="1" opacity=".35"/>
+</svg>
