@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./galaxy-liquid-glass-clean.gif" width="840" alt="Animated-liquid-glass-galaxy" />
+  <img src="./galaxy-liquid-glass.svg" width="840" alt="Animated-liquid-glass-galaxy" />
 </p>
 
 ## 🛠️ What I build
