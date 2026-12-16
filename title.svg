@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="96" viewBox="0 0 760 96" role="img" aria-label="Hey, I'm lxrelove">
+  <title>Hey, I'm lxrelove</title>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5f8f"/>
+      <stop offset="52%" stop-color="#ff7a59"/>
+      <stop offset="100%" stop-color="#ffb03a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.18 0; 0.18 0; -0.18 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hand { transform-origin: 566px 58px; animation: wave 2.4s ease-in-out infinite; }
+    @keyframes wave { 0%, 100% { transform: rotate(0deg); } 18% { transform: rotate(16deg); } 38% { transform: rotate(-8deg); } 58% { transform: rotate(14deg); } 78% { transform: rotate(-4deg); } }
+  </style>
+  <text x="6" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1" fill="url(#grad)">Hey, I'm lxrelove</text>
+  <text class="hand" x="548" y="64" font-size="50">👋</text>
+</svg>
