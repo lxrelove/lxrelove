@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Stuff I use">
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".28" stop-color="#bae6fd" stop-opacity=".75"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".35"/><stop offset=".8" stop-color="#ddd6fe" stop-opacity=".8"/><stop offset="1" stop-color="#ffffff" stop-opacity=".9"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".14"/></linearGradient>
+<linearGradient id="refract" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".25" stop-color="#22d3ee" stop-opacity=".65"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".8"/><stop offset=".8" stop-color="#a78bfa" stop-opacity=".65"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<filter id="soft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+<style>
+text{font-family:-apple-system,'SF Pro Display',Inter,'Segoe UI',sans-serif}.title{font-size:30px;font-weight:750;fill:#0f172a}.skill{font-size:17px;font-weight:650;fill:#0f172a;text-anchor:middle}.panel{fill:#ffffff;fill-opacity:.66}.inner{fill:none;stroke:#ffffff;stroke-opacity:.55}.pill{fill:#ffffff;fill-opacity:.45;stroke:#ffffff;stroke-opacity:.65}
+@media (prefers-color-scheme:dark){.title,.skill{fill:#f8fafc}.panel{fill-opacity:.10}.inner{stroke-opacity:.28}.pill{fill-opacity:.10;stroke-opacity:.35}}
+</style>
+</defs>
+<rect x="10" y="14" width="860" height="208" rx="30" fill="#020617" opacity=".20" filter="url(#soft)"/>
+<rect class="panel" x="6" y="6" width="868" height="208" rx="30" stroke="url(#edge)" stroke-width="1.7"/>
+<rect x="6" y="6" width="868" height="208" rx="30" fill="url(#sheen)"/>
+<rect class="inner" x="9" y="9" width="862" height="202" rx="27"/>
+<ellipse cx="440" cy="19" rx="320" ry="10" fill="#ffffff" opacity=".55" filter="url(#blur)"/>
+<rect x="52" y="204" width="776" height="3" rx="1.5" fill="url(#refract)"/>
+<text class="title" x="34" y="56">🧰 Stuff I use</text>
+<g>
+<rect class="pill" x="34" y="78" width="190" height="48" rx="24"/><circle cx="66" cy="102" r="9" fill="#3776ab"/><text class="skill" x="140" y="108">Python</text>
+<rect class="pill" x="238" y="78" width="190" height="48" rx="24"/><circle cx="270" cy="102" r="9" fill="#00599c"/><text class="skill" x="344" y="108">C++</text>
+<rect class="pill" x="442" y="78" width="190" height="48" rx="24"/><circle cx="474" cy="102" r="9" fill="#eab308"/><text class="skill" x="548" y="108">JavaScript</text>
+<rect class="pill" x="646" y="78" width="190" height="48" rx="24"/><circle cx="678" cy="102" r="9" fill="#e34f26"/><text class="skill" x="752" y="108">HTML</text>
+<rect class="pill" x="34" y="140" width="190" height="48" rx="24"/><circle cx="66" cy="164" r="9" fill="#1572b6"/><text class="skill" x="140" y="170">CSS</text>
+<rect class="pill" x="238" y="140" width="190" height="48" rx="24"/><circle cx="270" cy="164" r="9" fill="#339933"/><text class="skill" x="344" y="170">Node.js</text>
+<rect class="pill" x="442" y="140" width="190" height="48" rx="24"/><circle cx="474" cy="164" r="9" fill="#009688"/><text class="skill" x="548" y="170">FastAPI</text>
+<rect class="pill" x="646" y="140" width="190" height="48" rx="24"/><circle cx="678" cy="164" r="9" fill="#f05032"/><text class="skill" x="752" y="170">Git</text>
+</g>
+</svg>
