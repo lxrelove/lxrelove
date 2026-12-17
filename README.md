@@ -40,46 +40,64 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/lxrelove/telegram-utility-bot">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=telegram-utility-bot&theme=tokyonight&hide_border=true" alt="telegram-utility-bot project card" />
+      </a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></p>
+      <p><strong>🤖 telegram-utility-bot</strong><br />A small Python Telegram bot with everyday utilities — conversions, reminders, QR codes, weather via Open-Meteo and news from public RSS feeds.</p>
+      <p><a href="https://github.com/lxrelove/telegram-utility-bot">View repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lxrelove/weather-news-dashboard">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=weather-news-dashboard&theme=tokyonight&hide_border=true" alt="weather-news-dashboard project card" />
+      </a>
+      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /></p>
+      <p><strong>🌦️ weather-news-dashboard</strong><br />A modern weather and news dashboard with clean 3D liquid-glass animations, Open-Meteo weather and RSS news.</p>
+      <p><a href="https://github.com/lxrelove/weather-news-dashboard">View repository →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lxrelove/universal-text-toolkit">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=universal-text-toolkit&theme=tokyonight&hide_border=true" alt="universal-text-toolkit project card" />
+      </a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
+      <p><strong>🌍 universal-text-toolkit</strong><br />Universal Text Toolkit — 25 multilingual text functions for Italian, English and Romanian, from cleaning and keywords to readability and full analysis.</p>
+      <p><a href="https://github.com/lxrelove/universal-text-toolkit">View repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/lxrelove/text-utility-api">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=text-utility-api&theme=tokyonight&hide_border=true" alt="text-utility-api project card" />
       </a>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></p>
       <p><strong>🧩 text-utility-api</strong><br />A text-processing API built with Python and FastAPI, using Hugging Face models to turn raw text into useful, structured output.</p>
-      <p><a href="https://github.com/lxrelove/text-utility-api">View text-utility-api →</a></p>
+      <p><a href="https://github.com/lxrelove/text-utility-api">View repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lxrelove/price-monitor-api">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=price-monitor-api&theme=tokyonight&hide_border=true" alt="price-monitor-api project card" />
       </a>
-      <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-      <p><strong>🏷️ price-monitor-api</strong><br />A price-monitoring API built with Node.js and Express that extracts price data with Axios and Cheerio.</p>
-      <p><a href="https://github.com/lxrelove/price-monitor-api">View price-monitor-api →</a></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /></p>
+      <p><strong>📈 price-monitor-api</strong><br />A small Node.js API that tracks product prices and exposes clean endpoints for checking changes over time.</p>
+      <p><a href="https://github.com/lxrelove/price-monitor-api">View repository →</a></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
-## 📊 Languages by repository
+## 📊 Languages
 
-<p>Based on the two project repositories above.</p>
+Based on the five project repositories above.
 
-<table>
-  <tr>
-    <th align="left">Language</th>
-    <th align="left">Repository</th>
-    <th align="left">Share of project repositories</th>
-  </tr>
-  <tr>
-    <td>🐍 Python</td>
-    <td><a href="https://github.com/lxrelove/text-utility-api">text-utility-api</a></td>
-    <td>██████████░░░░░░░░░░ 50%</td>
-  </tr>
-  <tr>
-    <td>🟨 JavaScript</td>
-    <td><a href="https://github.com/lxrelove/price-monitor-api">price-monitor-api</a></td>
-    <td>██████████░░░░░░░░░░ 50%</td>
-  </tr>
-</table>
+| Language | Repositories | Share |
+| --- | --- | --- |
+| **Python** | [telegram-utility-bot](https://github.com/lxrelove/telegram-utility-bot), [universal-text-toolkit](https://github.com/lxrelove/universal-text-toolkit), [text-utility-api](https://github.com/lxrelove/text-utility-api) | `██████░░░░` **60%** |
+| **JavaScript** | [weather-news-dashboard](https://github.com/lxrelove/weather-news-dashboard), [price-monitor-api](https://github.com/lxrelove/price-monitor-api) | `████░░░░░░` **40%** |
+
+---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="20" alt="GitHub" /> <sub>Code, curiosity, and tools that actually help.</sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=620&lines=Clean+code+%C2%B7+useful+tools+%C2%B7+no+unnecessary+complexity;Websites+%C2%B7+AI+automations+%C2%B7+APIs+%C2%B7+remote+tech+support" alt="Clean code, useful tools, no unnecessary complexity" />
 </p>
