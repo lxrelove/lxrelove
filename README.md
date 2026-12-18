@@ -16,9 +16,10 @@
 
 ## What I build
 
-- **Websites & web apps** — fast, responsive and built for real users.
-- **AI automations & chatbots** — support and workflow automation.
-- **APIs & integrations** — connecting services and streamlining workflows.
+- 🌐 **Websites** — fast, responsive and made to be used
+- 🤖 **AI automations & chatbots** — less manual work, more flow
+- 🔌 **APIs & integrations** — connect services, move data, automate tasks
+- 🛠 **Remote tech support** — practical fixes and clear explanations
 
 <p align="center">
   <img src="./ai-graph-v5.svg" width="100%" alt="Animated graph connecting AI, APIs, data, automation, security and code" />
@@ -30,84 +31,90 @@
 
 ---
 
-## Tools & stack
+## Stuff I use
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,cpp,react,nextjs,tailwind&theme=dark" width="100%" alt="HTML, CSS, JavaScript, Python, C++, React, Next.js, Tailwind CSS" />
 </p>
 
-- **Frontend** — HTML, CSS, JavaScript, React, Next.js, Tailwind CSS
-- **Backend** — Python, FastAPI, REST APIs
-- **AI & Automation** — OpenAI API, Muse API, Chatbots
-- **Tools** — Git, GitHub, VS Code, Linux
+- HTML
+- CSS
+- JavaScript
+- Python
+- C++
+- React
+- Next.js
+- Tailwind CSS
 
 ---
 
-## Featured projects
+## Projects
 
-### NexaCore AI
-
-<p align="center">
-  <a href="https://github.com/lxrelove/NexaCore-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=NexaCore-AI&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="NexaCore AI" /></a>
-</p>
-
-AI-powered automation and AI agents for businesses, built with Next.js, TypeScript and Tailwind.
-
-`Next.js` `TypeScript` `React` `Tailwind CSS`
-
-### NexaCore Support
+### telegram-utility-bot
 
 <p align="center">
-  <a href="https://github.com/lxrelove/NexaCore-Support"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=NexaCore-Support&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="NexaCore Support" /></a>
+  <a href="https://github.com/lxrelove/telegram-utility-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=telegram-utility-bot&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="telegram-utility-bot" /></a>
 </p>
 
-A real-time AI customer support platform built with Python and WebSockets, with live chat and RAG knowledge base.
+A Python Telegram bot with useful commands for weather, news, links, notes, reminders, text tools and lightweight automation.
 
-`Python` `FastAPI` `WebSockets` `OpenAI`
+[View repository](https://github.com/lxrelove/telegram-utility-bot)
 
-### Portfolio
+### weather-news-dashboard
 
 <p align="center">
-  <a href="https://github.com/lxrelove/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=portfolio&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="Portfolio" /></a>
+  <a href="https://github.com/lxrelove/weather-news-dashboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=weather-news-dashboard&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="weather-news-dashboard" /></a>
 </p>
 
-Personal developer portfolio built with HTML, CSS and JavaScript, with sections for projects and skills.
+A responsive weather and news dashboard built with HTML, CSS and JavaScript, using public APIs with demo data fallback.
 
-`HTML` `CSS` `JavaScript`
+[View repository](https://github.com/lxrelove/weather-news-dashboard)
 
-### Chatbots
+### universal-text-toolkit
 
 <p align="center">
-  <a href="https://github.com/lxrelove/chatbots"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=chatbots&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="Chatbots" /></a>
+  <a href="https://github.com/lxrelove/universal-text-toolkit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=universal-text-toolkit&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="universal-text-toolkit" /></a>
 </p>
 
-A Python chatbot template for customer support with intent classification and conversation flow.
+A Python command-line toolkit for cleaning, analyzing and transforming text and files, with safe exports.
 
-`Python` `NLP` `Chatbot`
+[View repository](https://github.com/lxrelove/universal-text-toolkit)
 
-### API
+### text-utility-api
 
 <p align="center">
-  <a href="https://github.com/lxrelove/Api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=Api&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="API" /></a>
+  <a href="https://github.com/lxrelove/text-utility-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=text-utility-api&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="text-utility-api" /></a>
 </p>
 
-API integrations and automation scripts for connecting services and streamlining workflows.
+A Python API for text cleaning, analysis, slug generation, extraction, JSON formatting and file summaries.
 
-`Python` `APIs` `Automation`
+[View repository](https://github.com/lxrelove/text-utility-api)
+
+### price-monitor-api
+
+<p align="center">
+  <a href="https://github.com/lxrelove/price-monitor-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lxrelove&repo=price-monitor-api&theme=dark&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&icon_color=22d3ee" width="100%" alt="price-monitor-api" /></a>
+</p>
+
+A JavaScript API for monitoring prices, tracking changes, managing watchlists and sending threshold alerts.
+
+[View repository](https://github.com/lxrelove/price-monitor-api)
 
 ---
 
 ## Top languages
 
+Based on the five projects above.
+
 - **Python** — 60%
   - `██████░░░░`
-  - [chatbots](https://github.com/lxrelove/chatbots)
-  - [NexaCore-Support](https://github.com/lxrelove/NexaCore-Support)
-  - [Api](https://github.com/lxrelove/Api)
+  - [telegram-utility-bot](https://github.com/lxrelove/telegram-utility-bot)
+  - [universal-text-toolkit](https://github.com/lxrelove/universal-text-toolkit)
+  - [text-utility-api](https://github.com/lxrelove/text-utility-api)
 - **JavaScript** — 40%
   - `████░░░░░░`
-  - [NexaCore-AI](https://github.com/lxrelove/NexaCore-AI)
-  - [portfolio](https://github.com/lxrelove/portfolio)
+  - [weather-news-dashboard](https://github.com/lxrelove/weather-news-dashboard)
+  - [price-monitor-api](https://github.com/lxrelove/price-monitor-api)
 
 ---
 
