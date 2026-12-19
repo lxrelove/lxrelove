@@ -7,52 +7,33 @@
 </p>
 
 <table>
-<tr>
-<td width="58%" valign="top">
+  <tr>
+    <td width="44%" valign="top">
 
-### What I build
+## What I build
 
-- **Websites & web apps** — fast, modern, mobile-first
-- **AI automations** — scripts and workflows that save time
-- **APIs & integrations** — REST, webhooks, third-party services
-- **Remote tech support** — diagnosis, fixes, clear explanations
+- **Websites & web apps** — custom, fast, built around your needs
+- **AI automations** — workflows that cut manual work and save time
+- **APIs** — integrations and backends that connect your tools
+- **Remote tech support** — clear help, no jargon
 
-> I like small tools that solve real problems, clean code and things that just work.
-
-</td>
-<td width="42%" valign="top">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lxrelove&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" width="100%" alt="Contribution activity graph" />
-
-</td>
-</tr>
+    </td>
+    <td width="56%" valign="top" align="center">
+      <img src="./ai-graph-v6.svg?v=2" width="100%" alt="Animated AI graph: LLM, RAG, Agents, APIs, Data, Web, Bots and Vectors around an AI core, cycling cyan, violet, magenta, green and yellow like a terminal" />
+    </td>
+  </tr>
 </table>
 
-### Stuff I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css,git,github,vscode,linux,windows&theme=dark" alt="Python, C++, JavaScript, HTML, CSS, Git, GitHub, VS Code, Linux, Windows" />
-</p>
-
----
+## Stuff I use
 
 <p align="center">
-  <sub>Clean code · Clear communication · Always learning</sub>
-</p>
-
----
-
-## 📊 My GitHub
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lxrelove&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
+  <img src="./skills.svg" width="760" alt="Skills: Python, C++, JavaScript, HTML, CSS, Git, GitHub, Linux, AI tools, APIs" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lxrelove&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a855f7&text_color=c9d1d9&ring_color=a855f7" alt="lxrelove GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxrelove&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide=Procfile&custom_title=Languages%20by%20repo&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9" alt="Languages by repository" />
+  <img src="./tagline-terminal.svg" width="760" alt="Clean code · Clear communication · Always learning" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lxrelove/lxrelove/output/github-snake.svg" alt="Contribution snake" />
-</p>
+### My GitHub stats
+
+![lxrelove's GitHub stats](https://github-readme-stats.vercel.app/api?username=lxrelove&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
