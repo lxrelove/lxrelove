@@ -39,3 +39,20 @@
 <p align="center">
   <sub>Clean code · Clear communication · Always learning</sub>
 </p>
+
+---
+
+## 📊 My GitHub
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lxrelove&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lxrelove&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a855f7&text_color=c9d1d9&ring_color=a855f7" alt="lxrelove GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxrelove&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide=Procfile&custom_title=Languages%20by%20repo&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9" alt="Languages by repository" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lxrelove/lxrelove/output/github-snake.svg" alt="Contribution snake" />
+</p>
