@@ -10,30 +10,23 @@
   <tr>
     <td width="44%" valign="top">
 
-## What I build
+### 🟣 What I build
 
-- **Websites & web apps** — custom, fast, built around your needs
-- **AI automations** — workflows that cut manual work and save time
-- **APIs** — integrations and backends that connect your tools
-- **Remote tech support** — clear help, no jargon
+- 🟣 **Websites & web apps** — fast, clean and easy to use
+- 🔵 **AI automations** — tools that save time
+- 🟢 **APIs & integrations** — reliable backend services
+- 🟠 **Remote tech support** — clear help, step by step
+- 🔴 **Python, C++, JavaScript** — practical code, built to last
 
     </td>
-    <td width="56%" valign="top" align="center">
-      <img src="./ai-graph-v6.svg?v=2" width="100%" alt="Animated AI graph: LLM, RAG, Agents, APIs, Data, Web, Bots and Vectors around an AI core, cycling cyan, violet, magenta, green and yellow like a terminal" />
+    <td width="56%" valign="top">
+      <img src="./ai-graph-v5.svg" width="100%" alt="AI graph" />
     </td>
   </tr>
 </table>
 
-## Stuff I use
+### 🛠️ Stuff I use
 
-<p align="center">
-  <img src="./skills.svg" width="760" alt="Skills: Python, C++, JavaScript, HTML, CSS, Git, GitHub, Linux, AI tools, APIs" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css,git,github,vscode,linux,windows,sqlite,fastapi,flask&perline=13" alt="Python, C++, JavaScript, HTML, CSS, Git, GitHub, VS Code, Linux, Windows, SQLite, FastAPI, Flask" />
 </p>
-
-<p align="center">
-  <img src="./tagline-terminal.svg" width="760" alt="Clean code · Clear communication · Always learning" />
-</p>
-
-### My GitHub stats
-
-![lxrelove's GitHub stats](https://github-readme-stats.vercel.app/api?username=lxrelove&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
