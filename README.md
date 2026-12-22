@@ -13,7 +13,7 @@
 </td><td width="56%" valign="top"><img src="./ai-graph-v5.svg" width="100%" alt="AI graph"></td></tr></table>
 <p align="center"><img src="./wave.svg" width="100%" alt="Animated wave"></p>
 <p align="center"><img src="./stuff-title.svg" width="520" alt="Stuff I use"></p>
-<p align="center"><img src="./dock.svg" width="100%" alt="Animated skill dock"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py" width="54" alt="py"> <img src="https://skillicons.dev/icons?i=cpp" width="54" alt="cpp"> <img src="https://skillicons.dev/icons?i=js" width="54" alt="js"> <img src="https://skillicons.dev/icons?i=html" width="54" alt="html"> <img src="https://skillicons.dev/icons?i=css" width="54" alt="css"> <img src="https://skillicons.dev/icons?i=git" width="54" alt="git"> <img src="https://skillicons.dev/icons?i=github" width="54" alt="github"> <img src="https://skillicons.dev/icons?i=vscode" width="54" alt="vscode"> <img src="https://skillicons.dev/icons?i=linux" width="54" alt="linux"> <img src="https://skillicons.dev/icons?i=windows" width="54" alt="windows"> <img src="https://skillicons.dev/icons?i=sqlite" width="54" alt="sqlite"> <img src="https://skillicons.dev/icons?i=fastapi" width="54" alt="fastapi"> <img src="https://skillicons.dev/icons?i=flask" width="54" alt="flask"></p>
 <p align="center"><img src="./wave.svg" width="100%" alt="Animated wave"></p>
 <p align="center"><img src="./stats-title.svg" width="520" alt="GitHub stats"></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=lxrelove&style=flat-square&color=8b5cf6&label=Profile+views" alt="Profile views"></p>
